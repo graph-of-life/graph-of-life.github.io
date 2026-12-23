@@ -1,0 +1,12 @@
+escenario,cruce,distancia_m,eca_antes_ha,eca_despues_ha,cambio_pct
+retirar P1,si o no,50,3.62,3.57,-1.3
+retirar P1,si o no,100,6.11,3.71,-39.4
+retirar P1,si o no,155,6.11,5.53,-9.5
+retirar P1,si o no,250,6.11,5.53,-9.5
+retirar P1,gradual,50,4.12,3.68,-10.6
+retirar P1,gradual,100,4.80,4.20,-12.5
+retirar P1,gradual,155,5.17,4.53,-12.3
+retirar P1,gradual,250,5.48,4.84,-11.7
+"sin P1, unir P3 y P5 a 120 m",si o no,100,3.71,3.99,7.6
+"sin P1, unir P2 y P6 a 143 m",si o no,100,3.71,4.85,30.8
+"sin P1, unir P2 y P3 a 151 m",si o no,100,3.71,4.32,16.5
